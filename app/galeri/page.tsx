@@ -22,20 +22,20 @@ export default function GaleriPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             {[
-              "ayam bumbu rempah hidangan lezat",
-              "rendang daging sapi tradisional",
-              "ikan bakar bumbu kuning",
-              "nasi liwet dengan lauk pauk",
-              "interior outlet rasanusa",
-              "suasana makan di restoran",
-              "bumbu siap masak koleksi",
-              "proses memasak di dapur",
-              "pelanggan puas menikmati hidangan",
+              { label: "Ayam Bumbu Rempah", image: "/images/1-min.jpg" },
+              { label: "Rendang Daging Sapi", image: "/images/2-min.jpg" },
+              { label: "Ikan Bakar Bumbu Kuning", image: "/images/3-min.jpg" },
+              { label: "Nasi Liwet dengan Lauk", image: "/images/4-min.jpg" },
+              { label: "Interior Outlet RasaNusa", image: "/images/5-min.jpg" },
+              { label: "Suasana Makan di Restoran", image: "/images/6-min.jpg" },
+              { label: "Bumbu Siap Masak", image: "/images/7-min.jpg" },
+              { label: "Proses Memasak di Dapur", image: "/images/8-min.jpg" },
+              { label: "Pelanggan Menikmati Hidangan", image: "/images/1-min.jpg" },
             ].map((item, i) => (
               <div key={i} className="relative h-64 bg-muted rounded-lg overflow-hidden group cursor-pointer">
                 <img
-                  src={`/.jpg?height=300&width=400&query=${item}`}
-                  alt={item}
+                  src={item.image}
+                  alt={item.label}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
